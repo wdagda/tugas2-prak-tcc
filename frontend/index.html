@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>📝 Aplikasi Catatan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📝 Aplikasi Catatan</h1>
+
+    <!-- Form Tambah / Edit -->
+    <div class="form-card">
+      <h2 id="form-title">Tambah Catatan Baru</h2>
+      <input type="hidden" id="edit-id" />
+      <input type="text" id="judul" placeholder="Judul catatan..." />
+      <textarea id="isi" rows="4" placeholder="Isi catatan..."></textarea>
+      <div class="form-buttons">
+        <button id="btn-simpan" onclick="simpanCatatan()">💾 Simpan</button>
+        <button id="btn-batal" onclick="batalEdit()" style="display:none">❌ Batal</button>
+      </div>
+    </div>
+
+    <!-- Daftar Catatan -->
+    <h2>📋 Daftar Catatan</h2>
+    <div id="list-catatan">
+      <p>Memuat catatan...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

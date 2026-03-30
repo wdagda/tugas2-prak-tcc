@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    padding: 30px 16px;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 24px;
+    color: #2d3748;
+  }
+  
+  h2 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #4a5568;
+  }
+  
+  /* Form Card */
+  .form-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 32px;
+  }
+  
+  .form-card input[type="text"],
+  .form-card textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+    font-family: inherit;
+  }
+  
+  .form-card textarea {
+    resize: vertical;
+  }
+  
+  .form-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  #btn-simpan {
+    background: #4299e1;
+    color: white;
+  }
+  
+  #btn-simpan:hover { background: #3182ce; }
+  
+  #btn-batal {
+    background: #e2e8f0;
+    color: #4a5568;
+  }
+  
+  #btn-batal:hover { background: #cbd5e0; }
+  
+  /* Catatan Cards */
+  .catatan-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+    margin-bottom: 16px;
+    border-left: 4px solid #4299e1;
+  }
+  
+  .catatan-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+    color: #2d3748;
+  }
+  
+  .catatan-card p {
+    font-size: 0.95rem;
+    color: #718096;
+    margin-bottom: 10px;
+    white-space: pre-wrap;
+  }
+  
+  .catatan-card small {
+    font-size: 0.8rem;
+    color: #a0aec0;
+  }
+  
+  .card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  
+  .btn-edit {
+    background: #f6e05e;
+    color: #744210;
+  }
+  
+  .btn-edit:hover { background: #ecc94b; }
+  
+  .btn-hapus {
+    background: #fc8181;
+    color: white;
+  }
+  
+  .btn-hapus:hover { background: #f56565; }
+  
+  .empty-state {
+    text-align: center;
+    color: #a0aec0;
+    padding: 40px;
+  }

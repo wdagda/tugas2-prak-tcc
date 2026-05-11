@@ -1,11 +1,10 @@
-
 const mysql = require('mysql2');
 
 const connection = mysql.createConnection({
-  host: 'localhost',
-  user: 'root',
-  password: '',
-  database: 'notes_db'
+  host: '34.172.113.167',
+  user: 'admin',
+  password: 'mypassword',
+  database: 'notes_123230209'
 });
 
 connection.connect((err) => {
@@ -13,6 +12,7 @@ connection.connect((err) => {
     console.error('fail connect db', err.message);
     return;
   }
+
   console.log('connected with mysql');
 });
 

@@ -3,7 +3,7 @@ const cors = require('cors');
 const db = require('./db');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(cors());
@@ -15,7 +15,7 @@ app.use(express.json());
 
 // GET all catatan okh
 app.get('/api/catatan', (req, res) => {
-  const sql = 'SELECT * FROM catatan ORDER BY tanggal_dibuat DESC';
+  const sql = 'SELECT * FROM catatan ORDER BY terakhir_update DESC';
   db.query(sql, (err, results) => {
     if (err) return res.status(500).json({ error: err.message });
     res.json(results);
